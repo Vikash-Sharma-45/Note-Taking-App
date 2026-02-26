@@ -1,34 +1,30 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React from 'react'
 
-function App() {
-  const [count, setCount] = useState(0)
-
+const App = () => {
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+    <div className='h-screen bg-black text-white'>
+      <form action="" className='flex justify-between p-10'>
+          <div className='flex w-1/2 gap-4 flex-col items-start'>
+              <input 
+              type="text" 
+              placeholder='Enter Notes Heading' 
+              className='px-5 w-full py2 border-2 rounded'
+            />
+
+            <input 
+              type="text" 
+              placeholder='Enter Notes Content' 
+              className='px-5 w-full py-2 border-2 rounded h-20' 
+            />
+            <button 
+              className='bg-white w-full text-black px-5 py-2 rounded '>
+                Add Notes
+            </button>
+          </div>
+
+          <img className='-rotate-y-180 h-50' src="https://static.vecteezy.com/system/resources/thumbnails/049/578/155/small/a-black-and-white-drawing-of-a-man-writing-png.png" alt="" />
+      </form>
+    </div>
   )
 }
 
